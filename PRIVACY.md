@@ -11,7 +11,7 @@ account, no analytics, no ads.
 - **AI assistant connector (optional, off by default).** If you connect an
   MCP-compatible AI assistant or agent (by scanning the code it shows),
   CardPass uses the Internet to exchange your cards with the CardPass relay
-  (`cardpass-justin.duckdns.org`, public source code:
+  (`cardpass.duckdns.org`, public source code:
   https://github.com/justingalerne/cardpass-relay):
   - cards the assistant adds or edits, and a copy of the cards you created in
     CardPass (so it can find them), are **encrypted** (AES-256-GCM) with a key
@@ -69,7 +69,7 @@ votre appareil. Pas de compte, pas d'analytique, pas de publicité.
 - **Connecteur d'assistant IA (facultatif, désactivé par défaut).** Si vous
   connectez un assistant ou agent IA compatible MCP (en scannant le code qu'il
   affiche), CardPass utilise Internet pour échanger vos cartes avec le relais
-  CardPass (`cardpass-justin.duckdns.org`, code source public :
+  CardPass (`cardpass.duckdns.org`, code source public :
   https://github.com/justingalerne/cardpass-relay) :
   - les cartes que l'assistant ajoute ou modifie, et une copie des cartes que
     vous avez créées dans CardPass (pour qu'il puisse les retrouver), sont
